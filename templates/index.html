@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Deployment Site</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>My Simple Website</h1>
+      <p class="muted">A  site prepared for scripted deployment.</p>
+    </header>
+
+    <section class="card">
+      <h2>Deployment Test Page</h2>
+      <p>This page confirms your Python app is running.</p>
+      <dl>
+        <dt>Route</dt><dd><code>/</code></dd>
+        <dt>Framework</dt><dd>Flask</dd>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
